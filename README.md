@@ -12,4 +12,6 @@ loading the breast cancer dataset
 splitting the dataset into train data and test data
 implementing logistic regression
 evaluating the mo0del
+disclamer
+this is for educational and research project. It is not intended for medical dignosis.
 
