@@ -9,13 +9,18 @@ numpy
 scikit-learn
 
 
-> **current progress:**
+> **current progress: day 1**
 
 understanding supervised learning
 loading the breast cancer dataset
 splitting the dataset into train data and test data
 implementing logistic regression
 evaluating the model
+
+
+> **progress of day 2**
+Adding a graph using matplotlip.pyplot
+Making the heatmap of all the features
 
 
 > **disclamer**
